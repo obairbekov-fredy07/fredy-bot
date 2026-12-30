@@ -1,0 +1,15 @@
+services:
+  - type: worker
+    name: fredy-almaz-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: CHANNEL_USERNAME
+        value: "@Free_Fire_aeikh"
+      - key: ADMIN_ID
+        sync: false
+      - key: PYTHON_VERSION
+        value: "3.12.8"
